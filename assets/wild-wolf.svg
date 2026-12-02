@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">MTSFX Wild Wolf</title>
+  <desc id="desc">A fierce dimensional wolf head emblem with glowing amber eyes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d3551"/><stop offset=".55" stop-color="#111a2b"/><stop offset="1" stop-color="#05080f"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#2563a5" stop-opacity=".55"/><stop offset="1" stop-color="#05080f" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fur" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#f1f5f9"/><stop offset=".35" stop-color="#9ba9bb"/><stop offset=".72" stop-color="#465366"/><stop offset="1" stop-color="#182131"/></linearGradient>
+    <linearGradient id="darkfur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5e6d80"/><stop offset=".48" stop-color="#253145"/><stop offset="1" stop-color="#0a101a"/></linearGradient>
+    <linearGradient id="muzzle" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d5deea"/><stop offset=".55" stop-color="#738196"/><stop offset="1" stop-color="#273143"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff7ad"/><stop offset=".4" stop-color="#ffb21c"/><stop offset="1" stop-color="#e34b10"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2e8f0"/><stop offset=".48" stop-color="#64748b"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="105" fill="url(#bg)" stroke="#71839c" stroke-opacity=".5" stroke-width="3"/>
+  <ellipse cx="256" cy="242" rx="218" ry="215" fill="url(#halo)"/>
+  <path d="M103 172 76 63l116 65Q256 93 320 128L436 63l-26 128q24 51 18 105-9 102-94 149l-78 35-78-35q-85-47-94-149-5-70 19-124Z" fill="#03060b" opacity=".8" transform="translate(0 12)" filter="url(#shadow)"/>
+  <path d="m111 177-29-92 103 58q69-41 142 0l103-58-28 100q27 45 21 102-8 91-82 132l-85 44-85-44q-74-41-82-132-6-61 22-110Z" fill="url(#darkfur)" stroke="#cbd5e1" stroke-opacity=".48" stroke-width="5"/>
+  <path d="m112 175-22-70 82 53-11 75-38-27-33 42q-3-39 22-73Z" fill="url(#fur)" stroke="#e2e8f0" stroke-opacity=".55" stroke-width="3"/>
+  <path d="m400 175 22-70-82 53 11 75 38-27 33 42q3-39-22-73Z" fill="url(#fur)" stroke="#e2e8f0" stroke-opacity=".55" stroke-width="3"/>
+  <path d="m127 156 42 21-15 29-34-18-19 22-9-24Z" fill="#8b2637" stroke="#fda4af" stroke-opacity=".45" stroke-width="3"/>
+  <path d="m385 156-42 21 15 29 34-18 19 22 9-24Z" fill="#8b2637" stroke="#fda4af" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M149 215q48-54 102-13-34 40-94 40l-28-13Z" fill="#101522" stroke="#bec9d8" stroke-width="4"/>
+  <path d="M363 215q-48-54-102-13 34 40 94 40l28-13Z" fill="#101522" stroke="#bec9d8" stroke-width="4"/>
+  <path d="M155 225q43-27 81-4-31 20-70 17Z" fill="url(#gold)" filter="url(#glow)"/>
+  <path d="M357 225q-43-27-81-4 31 20 70 17Z" fill="url(#gold)" filter="url(#glow)"/>
+  <path d="m207 218-5 18m108-18 5 18" stroke="#160c08" stroke-width="6" stroke-linecap="round"/>
+  <path d="m256 158 24 65-20 47-4 8-4-8-20-47Z" fill="url(#fur)" stroke="#d7e0eb" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M168 269q37-15 72 3l16 30 16-30q35-18 72-3-15 49-58 66l-30 20-30-20q-43-17-58-66Z" fill="url(#muzzle)" stroke="#e2e8f0" stroke-opacity=".42" stroke-width="3"/>
+  <path d="M216 297q40-32 80 0l-10 23q-25 16-60 0Z" fill="#080c13" stroke="#aeb9c8" stroke-width="3"/>
+  <path d="m236 324 20 13 20-13-8 40-12 13-12-13Z" fill="#151b27" stroke="#8491a3" stroke-width="3"/>
+  <path d="M205 370q51 31 102 0l-22 33-29 17-29-17Z" fill="#7f1d2d" stroke="#d45b67" stroke-width="4"/>
+  <path d="m214 371 18 8-8 26-18-22Zm84 0-18 8 8 26 18-22Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="m157 286-34 22 25 4-17 26 48-18m215-34 34 22-25 4 17 26-48-18" fill="none" stroke="url(#steel)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="m191 130 25 30m105-30-25 30M138 245l26 14m210-14-26 14M183 344l25 9m121-9-25 9" stroke="#fff" stroke-opacity=".2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M256 130v55m0 211v36" stroke="#fbbf24" stroke-opacity=".65" stroke-width="4"/>
+</svg>
